@@ -1,17 +1,17 @@
-# Buggy Calculater
+# Buggy Calculator
 
-This is a simpel Python project that calcualtes the avrage of a list of numbers.
+This is a simple Python project that calculates the average of a list of numbers.
 
 ## How to run
 
-1. Instal Python on your computr.
+1. Install Python on your computer.
 2. Run the file with: `python calculator.py`
-3. Compair the output with the expected result.
+3. Compare the output with the expected result.
 
-## Expeted output
+## Expected output
 
-For the list `[2, 4, 6, 8]` the avrage should be `5.0`.
+For the list `[2, 4, 6, 8]` the average should be `5.0`.
 
-## Contribuiting
+## Contributing
 
-Find the mistaks in this project and fix them.
+Find the mistakes in this project and fix them.
